@@ -133,8 +133,7 @@ lunch.
 
 > Design note: here `allowedLateness` *is* the watermark hold-back, so each
 > window emits a single final result. Speculative early firing with re-emitted
-> *updated* results (the full Flink model) is intentionally deferred — see the
-> decision note in `CLAUDE.md`.
+> *updated* results (the full Flink model) is intentionally deferred.
 
 ## Status
 
@@ -204,3 +203,7 @@ engine/
   percentile.go   # nearest-rank percentile (used by the benchmark)
   *_test.go       # a test alongside each core mechanic
 ```
+
+## License
+
+[MIT](LICENSE)

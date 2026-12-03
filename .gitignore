@@ -11,3 +11,6 @@ coverage.out
 .DS_Store
 .idea/
 .vscode/
+
+# Local AI-assistant notes
+CLAUDE.md
