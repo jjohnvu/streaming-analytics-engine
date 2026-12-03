@@ -1,5 +1,7 @@
 # Streaming Analytics Engine
 
+[![CI](https://github.com/jjohnvu/streaming-analytics-engine/actions/workflows/ci.yml/badge.svg)](https://github.com/jjohnvu/streaming-analytics-engine/actions/workflows/ci.yml)
+
 A single-process **stream-processing engine in Go** that consumes a stream of
 timestamped events, groups them by key, and computes aggregations over time
 windows — correctly handling **late and out-of-order events**.
